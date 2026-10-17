@@ -1,0 +1,12 @@
+# Build artifacts
+*.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+
+# IDE and Language Server
+.cache/
+.vscode/
+.clangd
+compile_commands.json
