@@ -4,6 +4,8 @@ A complete 2D side-scrolling tile-based platformer built in **C++17** and **SDL2
 
 Featuring original characters, storyline, quest mechanics, NPC dialogue, 5 progressively challenging levels, variable jump physics, jetpack mechanics, and procedural pixel art that runs out-of-the-box with **zero external asset dependencies**.
 
+**Contents:** [Project structure](#1-project-folder-structure) · [Gameplay & controls](#2-core-gameplay--controls) · [Level map](#3-plain-text-level-map-legend) · [Build instructions](#4-build-instructions) · [Graphics & font fallback](#5-built-in-procedural-graphics--font-fallback) · [Ideas](#6-ideas-for-extending-the-game)
+
 ---
 
 ## 1. Project Folder Structure
